@@ -11,7 +11,7 @@ My TryHackMe Report for Lab L01-B04
 
 ## Proof & Limitations Disclosure
 
-![Nmap Full-Port Scan Output](131565.jpg)
+![Nmap Full-Port Scan Output](131565.jpeg)
 
 ### Limitation & Scope Disclosure
 - **Single Screenshot Evidence:** `131565.jpg` is the **only** proof screenshot captured for this submission. No screenshots or verified outputs were captured for FTP file retrieval (`ForMitch.txt`), web directory enumeration, CMS Made Simple exploitation, user flag access, or root privilege escalation.
